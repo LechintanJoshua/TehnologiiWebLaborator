@@ -1,0 +1,93 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e0e5ec;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.review-container {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 480px;
+}
+
+.review-container h1 {
+    margin-bottom: 20px;
+    color: #222b36;
+    font-size: 22px;
+    text-align: center;
+}
+
+.review-container p {
+    margin-bottom: 15px;
+    color: #333;
+    font-size: 14px;
+}
+
+.review-container label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+    color: #222b36;
+}
+
+.review-container input,
+.review-container select,
+.review-container textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+}
+
+.review-container button {
+    width: 100%;
+    padding: 12px;
+    background-color: #222b36;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.review-container button:hover {
+    background-color: #1a1e24;
+}
+
+.review-container button.btn-danger {
+    background-color: #c0392b;
+}
+
+.review-container button.btn-danger:hover {
+    background-color: #a93226;
+}
+
+.back-link {
+    display: block;
+    text-align: center;
+    margin-top: 15px;
+    color: #222b36;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.back-link:hover {
+    color: #f39c12;
+}
